@@ -35,9 +35,11 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 .cache/
+.gradle/
 
 # Build and test output
 dist/
 build/
+.next/
 coverage/
 .coverage
