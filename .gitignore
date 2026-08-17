@@ -10,6 +10,7 @@ Thumbs.db
 
 # Environment variables and local configuration
 .env
+.env.local
 .env.*
 !.env.example
 *.local
@@ -40,4 +41,3 @@ dist/
 build/
 coverage/
 .coverage
-
